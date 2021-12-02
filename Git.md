@@ -16,6 +16,9 @@ Coding collaboration
 Working with Git
 Initialize Git on a folder, making it a Repository
 Git now creates a hidden folder to keep track of changes in that folder
+
+More about GIT:
+https://www.w3schools.com/git/default.asp?remote=github
 When a file is changed, added or deleted, it is considered modified
 You select the modified files you want to Stage
 The Staged files are Committed, which prompts Git to store a permanent snapshot of the files
